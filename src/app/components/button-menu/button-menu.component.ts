@@ -16,6 +16,7 @@ export class ButtonMenuComponent implements OnInit {
   /**
    * TODO: provide an EventEmitter intended for decrementing the parent component's count value.
    */
+  @Output()
   decrementEvent : EventEmitter<any> = new EventEmitter<any>();
 
   /**
